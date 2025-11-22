@@ -1,0 +1,11 @@
+Linear Regression(Regression): https://chatgpt.com/share/690e21f2-6834-800b-bc91-dfc6d6a0a504
+Logistic Regression(Classification): https://chatgpt.com/share/690f15a8-5738-800b-a9aa-208e1fe3fd0c
+K-NN (Regression+Classification): https://chatgpt.com/share/690f7760-1a5c-800b-9b5e-f010d8e87936
+Decision Trees(Regression+Classification): https://chatgpt.com/share/690f809a-7df4-800b-abd3-44ca8b1383c6
+Random Forest(Regression+Classification): https://chatgpt.com/share/69142157-266c-800b-9ad4-e05c8e6fca35
+K-Means(Clustering): https://chatgpt.com/share/69142e46-0080-800b-ab1b-0497f984252b
+Support Vector Machine (Classification+Regression): https://chatgpt.com/share/69185ab2-611c-800b-8cfd-0bb676fc139a
+Gradient Boosting (Classification+Regression): https://chatgpt.com/share/69185d20-3f24-800b-8df0-e6ddbe145a34
+Neural Networks Theory: https://chatgpt.com/share/691da15c-a20c-800b-b309-1fa20b148705
+MNIST DataSet Neural Network: https://chatgpt.com/share/691efc77-1f8c-800b-855d-3e4b420fe0e8
+Binary Classification Using Neural Networks: https://chatgpt.com/share/6920557b-b520-800b-b879-408e9cb54590
